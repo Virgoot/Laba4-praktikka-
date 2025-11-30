@@ -1,0 +1,29 @@
+D:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).GeneratedMSBuildEditorConfig.editorconfig
+D:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).AssemblyInfoInputs.cache
+D:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).AssemblyInfo.cs
+D:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).csproj.CoreCompileInputs.cache
+d:\ddd\Laba3 (praktikum)\bin\Debug\net8.0\Laba3 (praktikum).exe
+d:\ddd\Laba3 (praktikum)\bin\Debug\net8.0\Laba3 (praktikum).deps.json
+d:\ddd\Laba3 (praktikum)\bin\Debug\net8.0\Laba3 (praktikum).runtimeconfig.json
+d:\ddd\Laba3 (praktikum)\bin\Debug\net8.0\Laba3 (praktikum).dll
+d:\ddd\Laba3 (praktikum)\bin\Debug\net8.0\Laba3 (praktikum).pdb
+d:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).dll
+d:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\refint\Laba3 (praktikum).dll
+d:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).pdb
+d:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\Laba3 (praktikum).genruntimeconfig.cache
+d:\ddd\Laba3 (praktikum)\obj\Debug\net8.0\ref\Laba3 (praktikum).dll
+D:\laba4\bin\Debug\net8.0\Laba3 (praktikum).exe
+D:\laba4\bin\Debug\net8.0\Laba3 (praktikum).deps.json
+D:\laba4\bin\Debug\net8.0\Laba3 (praktikum).runtimeconfig.json
+D:\laba4\bin\Debug\net8.0\Laba3 (praktikum).dll
+D:\laba4\bin\Debug\net8.0\Laba3 (praktikum).pdb
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).GeneratedMSBuildEditorConfig.editorconfig
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).AssemblyInfoInputs.cache
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).AssemblyInfo.cs
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).csproj.CoreCompileInputs.cache
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).sourcelink.json
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).dll
+D:\laba4\obj\Debug\net8.0\refint\Laba3 (praktikum).dll
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).pdb
+D:\laba4\obj\Debug\net8.0\Laba3 (praktikum).genruntimeconfig.cache
+D:\laba4\obj\Debug\net8.0\ref\Laba3 (praktikum).dll
